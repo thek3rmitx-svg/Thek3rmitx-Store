@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>k3rmitx store</title>
+<meta name="claude:search" content="Storefront page for k3rmitx with eight listing spots, each a clickable picture that links out to where the item is sold. Black and purple heist theme with a 3D safe that cracks open when clicked, a night skyline with searchlights, laser beams, flying cash and tilting cards. Also known as a shop landing page, link store or product gallery.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;700&family=Unbounded:wght@600;900&display=swap">
+<style>
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+:root{--bg:#07040c;--deep:#1c0b38;--vio:#8a3dff;--lil:#dcc4ff;--ink:#f6f0ff}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip;scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;color-scheme:dark;background:var(--bg);color:var(--ink);font:500 17px/1.5 Onest,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-weight:900;font-size:clamp(30px,5vw,52px)}p{margin:0}a{color:inherit}
+.band{position:relative;padding:clamp(56px,8vw,110px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;min-height:56px;padding:0 30px;border-radius:14px;background:var(--vio);color:#fff;font:600 16px Unbounded,system-ui,sans-serif;text-decoration:none;transition:transform .35s cubic-bezier(.2,1.6,.4,1)}
+.btn::after{content:'';position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,#ffffff80 50%,transparent 65%);transform:translateX(-110%);animation:shine 3.2s infinite}
+@keyframes shine{45%,100%{transform:translateX(110%)}}
+:focus-visible{outline:3px solid var(--lil);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{position:relative;height:clamp(620px,100svh,900px);overflow:hidden;background:radial-gradient(60% 60% at 70% 62%,#48158f 0,#1c0b38 45%,var(--bg) 100%)}
+#gl{position:absolute;inset:0;width:100%;height:100%;cursor:pointer;touch-action:pan-y}
+nav{position:relative;z-index:2;display:flex;align-items:center;gap:22px;padding:16px max(5vw,16px);pointer-events:none}
+nav a{pointer-events:auto;display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none}
+nav a:first-child{margin-right:auto;font:900 18px Unbounded,system-ui,sans-serif}
+nav a:not(:first-child){background:linear-gradient(var(--lil),var(--lil)) 0 80%/0 2px no-repeat;transition:background-size .3s}
+nav a:hover{background-size:100% 2px}
+.copy{position:absolute;z-index:1;left:max(5vw,16px);top:50%;transform:translateY(-50%);width:min(560px,90%);pointer-events:none}
+.copy a{pointer-events:auto}
+h1{font-weight:900;font-size:clamp(46px,8.4vw,112px);letter-spacing:-.04em;display:flex}
+h1 span{display:inline-block;animation:slam .8s cubic-bezier(.2,1.5,.35,1) backwards;animation-delay:calc(var(--i)*70ms + .1s);transition:transform .3s cubic-bezier(.2,1.8,.4,1),color .3s;pointer-events:auto}
+h1 span:hover{transform:translateY(-16px) rotate(-7deg);color:#b98aff}
+@keyframes slam{from{transform:translateY(-120vh) rotate(40deg) scale(1.6)}}
+.copy p{font-size:clamp(18px,2vw,22px);margin:18px 0 28px;color:var(--lil)}
+#city{position:absolute;left:0;bottom:0;width:100%;height:56%}
+#city .w{animation:tw 4s steps(2) infinite}@keyframes tw{50%{opacity:.15}}
+.beam{position:absolute;bottom:-8%;width:300px;height:125%;transform-origin:50% 100%;background:linear-gradient(0deg,#a668ff66,#8a3dff14 75%,transparent);clip-path:polygon(47% 100%,53% 100%,100% 0,0 0);animation:sweep 7s ease-in-out infinite alternate}
+@keyframes sweep{from{transform:rotate(-34deg)}to{transform:rotate(26deg)}}
+@media(max-width:860px){.copy{top:84px;transform:none;text-align:center;left:5%}h1{justify-content:center;font-size:clamp(44px,14vw,92px)}.copy p{margin:12px 0 18px}}
+#glow{position:fixed;left:-300px;top:-300px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,#8a3dff30,transparent 65%);pointer-events:none;z-index:5}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:6}
+.tape{overflow:hidden;background:var(--vio);transform:rotate(-1.6deg) scale(1.03);position:relative;z-index:2}
+.tape div{display:flex;width:max-content;animation:tape 22s linear infinite}
+.tape span{font:900 clamp(20px,3vw,30px) Unbounded,system-ui,sans-serif;padding:14px 22px;white-space:nowrap}
+.tape span:nth-child(even){color:var(--bg)}
+@keyframes tape{to{transform:translateX(-50%)}}
+</style>
+<div id="glow"></div><canvas id="fx" aria-hidden="true"></canvas>
+<header class="hero" id="top">
+  <div class="beam" style="left:4%"></div><div class="beam" style="left:58%;animation-duration:9s;animation-direction:alternate-reverse"></div>
+  <svg id="city" viewBox="0 0 1600 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+  <canvas id="gl" aria-label="A safe full of cash glowing purple. Click it to crack it open."></canvas>
+  <nav><a href="#top">k3rmitx</a><a href="#listings">The loot</a><a href="#how">The plan</a></nav>
+  <div class="copy"><h1 id="name" aria-label="k3rmitx"></h1><p>Crack the safe. Grab the bag. Go.</p><a class="btn mag" href="#listings">See the loot</a></div>
+</header>
+<div class="tape" aria-hidden="true"><div id="tape"></div></div>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,26px);margin-top:44px;perspective:1400px}
+.slot{animation:bob 5s ease-in-out infinite alternate;animation-delay:calc(var(--i)*-.9s)}
+@keyframes bob{from{transform:translateY(-5px)}to{transform:translateY(7px)}}
+.card{--rx:0deg;--ry:0deg;--mx:50%;--my:50%;position:relative;display:block;padding:3px;border-radius:22px;text-decoration:none;background:#2c1552;transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .25s ease-out;transform-style:preserve-3d}
+.card::before{content:'';position:absolute;inset:0;border-radius:22px;background:conic-gradient(from var(--a),transparent 0 55%,#8a3dff 75%,#f6f0ff 88%,transparent);animation:spin 3.5s linear infinite;animation-delay:calc(var(--i)*-.45s)}
+@keyframes spin{to{--a:360deg}}
+.face{position:relative;border-radius:19px;overflow:hidden;background:#120722}
+.pic{position:relative;aspect-ratio:1;overflow:hidden}
+.pic img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.9,.3,1)}
+.card:hover img,.card:focus-visible img{transform:scale(1.14) rotate(2deg)}
+.pic::after{content:'';position:absolute;inset:0;opacity:0;transition:opacity .25s;background:radial-gradient(circle at var(--mx) var(--my),#ffffff66,transparent 45%)}
+.card:hover .pic::after{opacity:1}
+.meta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:2px 10px;padding:14px 16px 16px}
+.meta b{font:600 15px Unbounded,system-ui,sans-serif}.meta span{color:var(--lil);font-weight:700}
+.card.no{animation:no .4s}@keyframes no{20%{transform:translateX(-9px) rotate(-2deg)}50%{transform:translateX(8px) rotate(2deg)}80%{transform:translateX(-4px)}}
+.vault{position:relative}
+.lz{position:absolute;inset:0 -6vw;pointer-events:none;z-index:3;transition:opacity .35s}
+.lz i{opacity:.75;position:absolute;left:0;width:100%;height:3px;background:#e3ceff;box-shadow:0 0 14px 3px #8a3dff;animation:lz 6s ease-in-out infinite alternate}
+@keyframes lz{from{transform:translateY(-70px) rotate(var(--r))}to{transform:translateY(90px) rotate(calc(var(--r)*-1))}}
+@media(hover:hover){.vault:hover .lz{opacity:0}}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+.rise{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+.slide{animation:slide linear both;animation-timeline:view();animation-range:entry 0% cover 32%}}}
+@keyframes rise{from{transform:translateY(calc(90px + var(--c,0)*45px)) rotateX(-35deg) scale(.82)}}
+@keyframes slide{from{transform:translateX(-22vw) skewX(14deg)}}
+</style>
+<section class="band" id="listings"><div class="in"><h2 class="slide">Tonight's haul</h2><div class="vault"><div class="lz" aria-hidden="true"><i style="top:18%;--r:7deg"></i><i style="top:47%;--r:-9deg;animation-duration:7.5s"></i><i style="top:78%;--r:6deg;animation-duration:5s"></i></div><div class="grid" id="grid"></div></div></div></section>
+
+<style>
+#how{background:var(--deep)}
+.steps{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.steps svg{display:block;width:100%;height:auto;overflow:hidden;border-radius:20px}
+.steps h3{font-weight:600;font-size:21px;margin:18px 0 6px}.steps p{color:var(--lil)}
+.tap{animation:tap 1.8s ease-in-out infinite}@keyframes tap{50%{transform:translate(-14px,-16px)}}
+.fill{transform-origin:0 0;animation:fill 2.4s ease-in-out infinite}@keyframes fill{from{transform:scaleX(0)}70%,100%{transform:none}}
+.scan{animation:scan 4s ease-in-out infinite alternate}@keyframes scan{from{transform:translateX(-52px)}to{transform:translateX(52px)}}
+.road{animation:road .5s linear infinite}@keyframes road{to{stroke-dashoffset:48}}.car{animation:car .28s ease-in-out infinite alternate}@keyframes car{to{transform:translateY(-3px)}}
+.drop{animation:drop 2s cubic-bezier(.5,0,.4,1.4) infinite}@keyframes drop{from{transform:translateY(-46px)}55%,100%{transform:none}}
+@media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr)}.steps svg{max-width:300px}}
+.end{text-align:center;overflow:hidden;background:radial-gradient(60% 120% at 50% 110%,#6a22d6,#1c0b38 60%,var(--bg))}
+.end h2{font-size:clamp(36px,7.5vw,84px);margin-bottom:30px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding:24px max(5vw,16px);color:var(--lil);font-size:15px}
+</style>
+<section class="band" id="how"><div class="in"><h2 class="slide">The plan</h2><ol class="steps">
+<li><svg viewBox="0 0 320 190" aria-hidden="true"><rect width="320" height="190" rx="20" fill="#0f061e"/><path d="M50 160V70h60v90zM126 160V44h68v116zM210 160V84h60v76z" fill="#4a2090"/><path d="M142 62h14v14h-14zM166 62h14v14h-14zM142 90h14v14h-14zM166 118h14v14h-14zM66 88h12v12H66zM228 102h12v12h-12z" fill="#dcc4ff"/><g class="scan" fill="none" stroke="#f6f0ff" stroke-width="7"><circle cx="122" cy="96" r="40"/><circle cx="198" cy="96" r="40"/></g></svg><h3>Case the joint</h3><p>Scope the shelf, tap what you want.</p></li>
+<li><svg viewBox="0 0 320 190" aria-hidden="true"><rect width="320" height="190" rx="20" fill="#0f061e"/><g class="drop"><path d="M84 52h152v72H84z" fill="#8a3dff"/><path d="M96 64h128v48H96z" fill="none" stroke="#dcc4ff" stroke-width="4"/><circle cx="160" cy="88" r="17" fill="#dcc4ff"/></g><path d="M84 128h152v14H84z" fill="#6a22d6"/><path d="M84 146h152v14H84z" fill="#4a2090"/></svg><h3>Pay the crew</h3><p>The listing opens on Eldorado. Check out there.</p></li>
+<li><svg viewBox="0 0 320 190" aria-hidden="true"><rect width="320" height="190" rx="20" fill="#0f061e"/><path d="M0 142h320v28q0 20-20 20H20q-20 0-20-20z" fill="#1c0b38"/><path class="road" d="M-40 166H360" stroke="#dcc4ff" stroke-width="5" stroke-dasharray="26 22"/><g class="car"><path d="M236 116l84-26v44z" fill="#dcc4ff" opacity=".35"/><path d="M66 130v-22q0-8 10-10l26-4 24-26q5-5 13-5h42q8 0 14 6l24 25 20 5q9 2 9 11v20z" fill="#8a3dff"/><path d="M116 93l18-19h20v19zM162 93V74h18q5 0 8 4l14 15z" fill="#0f061e"/><circle cx="104" cy="132" r="19" fill="#07040c" stroke="#dcc4ff" stroke-width="6"/><circle cx="206" cy="132" r="19" fill="#07040c" stroke="#dcc4ff" stroke-width="6"/></g></svg><h3>Make the getaway</h3><p>Order lands, you ride off into the night.</p></li>
+</ol></div></section>
+<section class="band end"><h2>Sirens in two minutes. One more?</h2><a class="btn mag" href="#listings">Back to the loot</a></section>
+<footer><span>k3rmitx store</span><span>Independent seller. Not affiliated with Eldorado or any game.</span></footer>
+
+<script>
+/* ===== YOUR STUFF. img = picture, href = where clicking the picture goes ===== */
+const STORE = 'k3rmitx';
+const LISTINGS = [
+  {name:'Listing 1', price:'', img:'', href:'#'},
+  {name:'Listing 2', price:'', img:'', href:'#'},
+  {name:'Listing 3', price:'', img:'', href:'#'},
+  {name:'Listing 4', price:'', img:'', href:'#'},
+  {name:'Listing 5', price:'', img:'', href:'#'},
+  {name:'Listing 6', price:'', img:'', href:'#'},
+  {name:'Listing 7', price:'', img:'', href:'#'},
+  {name:'Listing 8', price:'', img:'', href:'#'},
+];
+</script>
+<script>
+{
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+$('name').innerHTML=[...STORE].map((c,i)=>`<span aria-hidden="true" style="--i:${i}">${esc(c)}</span>`).join('');
+$('tape').innerHTML=Array(6).fill('<span>Grab the bag</span><span>Stay low</span><span>Drive</span><span>Split the take</span>').join('');
+// skyline
+{let o='',rn=7;const q=()=>(rn=rn*16807%2147483647)/2147483647;for(const[c,h0,h1,lit]of[['#2a1156',170,390,0],['#12072a',70,250,1]])for(let x=-10;x<1610;){const w=60+q()*80|0,h=h0+q()*(h1-h0)|0,y=420-h;o+=`<path d="M${x} 420V${y}h${w}v${h}z" fill="${c}"/>`;if(q()>.6)o+=`<path d="M${x+w/2-2} ${y-34}h4v36h-4z" fill="${c}"/>`;if(lit)for(let b=y+16;b<405;b+=24)for(let a=x+12;a<x+w-14;a+=20)if(q()>.66)o+=`<rect${q()>.8?` class="w" style="animation-delay:-${(q()*4).toFixed(1)}s"`:''} x="${a}" y="${b}" width="9" height="12" fill="${q()>.5?'#a668ff':'#dcc4ff'}"/>`;x+=w+(q()*8|0)}$('city').innerHTML=o}
+// blank picture until a real one is set
+const blank=i=>'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs><linearGradient id="g" gradientTransform="rotate(${i*45} .5 .5)"><stop stop-color="#6a22d6"/><stop offset="1" stop-color="#1c0b38"/></linearGradient></defs><rect width="400" height="400" fill="url(#g)"/><g fill="none" stroke="#a668ff" stroke-opacity=".35" stroke-width="3">${[90,150,210,270].map(r=>`<circle cx="${i%2?400:0}" cy="${i%4<2?400:0}" r="${r}"/>`).join('')}</g><rect x="96" y="96" width="208" height="208" rx="24" fill="#12072a" stroke="#8a3dff" stroke-width="12"/><path d="M96 140h-14v32h14M96 228h-14v32h14" fill="#8a3dff"/><g transform="rotate(${i*23} 200 200)"><circle cx="200" cy="200" r="50" fill="none" stroke="#dcc4ff" stroke-width="13"/><path d="M200 128v144M138 164l124 72M262 164l-124 72" stroke="#dcc4ff" stroke-width="11" stroke-linecap="round"/></g><circle cx="200" cy="200" r="17" fill="#f6f0ff"/></svg>`);
+$('grid').innerHTML=LISTINGS.map((l,i)=>`<div class="rise" style="--c:${i%4}"><div class="slot" style="--i:${i}"><a class="card" style="--i:${i}" href="${esc(l.href||'#')}"${l.href&&l.href!=='#'?' target="_blank" rel="noopener"':''}><div class="face"><div class="pic"><img src="${esc(l.img||blank(i))}" alt="${esc(l.name)}"></div><div class="meta"><b>${esc(l.name)}</b><span>${esc(l.price||'Empty spot')}</span></div></div></a></div></div>`).join('');
+
+// particles
+const fx=$('fx'),c2=fx.getContext('2d');let ps=[],run=false;
+const size=()=>{const d=Math.min(devicePixelRatio,2);fx.width=innerWidth*d;fx.height=innerHeight*d;c2.setTransform(d,0,0,d,0,0)};size();addEventListener('resize',size);
+const cols=['#8a3dff','#dcc4ff','#b98aff','#fff'];
+const burst=(x,y,n,p)=>{if(still)return;for(let i=0;i<n;i++){const a=Math.random()*6.28,s=(.3+Math.random())*p;ps.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-p*.35,r:3+Math.random()*7,a,va:Math.random()*.4-.2,l:1,c:cols[i%4],b:i%2})}if(!run){run=true;requestAnimationFrame(step)}};
+const step=()=>{c2.clearRect(0,0,innerWidth,innerHeight);ps=ps.filter(p=>p.l>0);for(const p of ps){p.x+=p.vx;p.y+=p.vy;p.vx*=.97;p.vy=p.vy*.97+.28;p.a+=p.va;p.l-=.017;const r=p.r*Math.max(p.l,0),k=Math.cos(p.a)*r,s=Math.sin(p.a)*r;c2.fillStyle=p.c;if(p.b){c2.save();c2.translate(p.x,p.y);c2.rotate(p.a);c2.scale(1,Math.cos(p.a*2.3));c2.fillRect(-r*2,-r,r*4,r*2);c2.fillStyle='#2a0f52';c2.beginPath();c2.arc(0,0,r*.5,0,7);c2.fill();c2.restore();continue}c2.beginPath();c2.moveTo(p.x+k,p.y+s);c2.lineTo(p.x-s*.6,p.y+k*.6);c2.lineTo(p.x-k,p.y-s);c2.lineTo(p.x+s*.6,p.y-k*.6);c2.fill()}run=ps.length>0;if(run)requestAnimationFrame(step);else c2.clearRect(0,0,innerWidth,innerHeight)};
+
+// cards
+for(const card of document.querySelectorAll('.card')){
+  card.addEventListener('pointermove',e=>{if(still||e.pointerType==='touch')return;const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;for(const[k,v]of[['--ry',(x-.5)*26+'deg'],['--rx',(.5-y)*22+'deg'],['--mx',x*100+'%'],['--my',y*100+'%']])card.style.setProperty(k,v)});
+  card.addEventListener('pointerleave',()=>{card.style.setProperty('--rx','0deg');card.style.setProperty('--ry','0deg')});
+  card.addEventListener('click',e=>{const r=card.getBoundingClientRect();burst(e.clientX||r.left+r.width/2,e.clientY||r.top+r.height/2,34,11);if(card.getAttribute('href')==='#'){e.preventDefault();card.classList.remove('no');void card.offsetWidth;card.classList.add('no')}});
+}
+// cursor glow and magnetic buttons
+let mx=innerWidth*.7,my=innerHeight*.5;
+addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;$('glow').style.transform=`translate(${mx}px,${my}px)`});
+for(const b of document.querySelectorAll('.mag')){b.addEventListener('pointermove',e=>{if(still)return;const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.4}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')}
+window.STOREFX={burst,still,mouse:()=>[mx/innerWidth*2-1,my/innerHeight*2-1]};
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script>
+if(window.THREE)try{
+const T=THREE,{burst,still,mouse}=STOREFX,cv=document.getElementById('gl');
+const R=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:true});R.setPixelRatio(Math.min(devicePixelRatio,2));
+const S=new T.Scene(),cam=new T.PerspectiveCamera(38,1,.1,60);
+const mat=(color,o={})=>new T.MeshStandardMaterial({color,roughness:.36,metalness:.35,...o});
+const dark=mat(0x2b1450),trim=mat(0x8a3dff,{emissive:0x5a18d0,emissiveIntensity:.7}),pale=mat(0xdcc4ff,{emissive:0x8a3dff,emissiveIntensity:.5}),inner=new
