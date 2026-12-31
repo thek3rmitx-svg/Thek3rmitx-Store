@@ -42,6 +42,7 @@ h1 span:hover{transform:translateY(-16px) rotate(-7deg);color:#b98aff}
 #city .w{animation:tw 4s steps(2) infinite}@keyframes tw{50%{opacity:.15}}
 .beam{position:absolute;bottom:-8%;width:300px;height:125%;transform-origin:50% 100%;background:linear-gradient(0deg,#a668ff66,#8a3dff14 75%,transparent);clip-path:polygon(47% 100%,53% 100%,100% 0,0 0);animation:sweep 7s ease-in-out infinite alternate}
 @keyframes sweep{from{transform:rotate(-34deg)}to{transform:rotate(26deg)}}
+@media(max-width:480px){nav{gap:14px}nav a{font-size:15px}nav a:first-child{font-size:16px}}
 @media(max-width:860px){.copy{top:84px;transform:none;text-align:center;left:5%}h1{justify-content:center;font-size:clamp(44px,14vw,92px)}.copy p{margin:12px 0 18px}}
 #glow{position:fixed;left:-300px;top:-300px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,#8a3dff30,transparent 65%);pointer-events:none;z-index:5}
 #fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:6}
@@ -56,7 +57,7 @@ h1 span:hover{transform:translateY(-16px) rotate(-7deg);color:#b98aff}
   <div class="beam" style="left:4%"></div><div class="beam" style="left:58%;animation-duration:9s;animation-direction:alternate-reverse"></div>
   <svg id="city" viewBox="0 0 1600 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
   <canvas id="gl" aria-label="A safe full of cash glowing purple. Click it to crack it open."></canvas>
-  <nav><a href="#top">k3rmitx</a><a href="#listings">The loot</a><a href="#how">The plan</a></nav>
+  <nav><a href="#top">k3rmitx</a><a href="#listings">The loot</a><a href="#how">The plan</a><a href="https://discord.gg/VNbJtqvkvx" target="_blank" rel="noopener">Discord</a></nav>
   <div class="copy"><h1 id="name" aria-label="k3rmitx"></h1><p>Crack the safe. Grab the bag. Go.</p><a class="btn mag" href="#listings">See the loot</a></div>
 </header>
 <div class="tape" aria-hidden="true"><div id="tape"></div></div>
@@ -103,6 +104,7 @@ h1 span:hover{transform:translateY(-16px) rotate(-7deg);color:#b98aff}
 .drop{animation:drop 2s cubic-bezier(.5,0,.4,1.4) infinite}@keyframes drop{from{transform:translateY(-46px)}55%,100%{transform:none}}
 @media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr)}.steps svg{max-width:300px}}
 .end{text-align:center;overflow:hidden;background:radial-gradient(60% 120% at 50% 110%,#6a22d6,#1c0b38 60%,var(--bg))}
+.end .btn{margin:6px}.end .alt{background:var(--ink);color:#1c0b38}
 .end h2{font-size:clamp(36px,7.5vw,84px);margin-bottom:30px}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding:24px max(5vw,16px);color:var(--lil);font-size:15px}
 </style>
@@ -111,7 +113,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;pa
 <li><svg viewBox="0 0 320 190" aria-hidden="true"><rect width="320" height="190" rx="20" fill="#0f061e"/><g class="drop"><path d="M84 52h152v72H84z" fill="#8a3dff"/><path d="M96 64h128v48H96z" fill="none" stroke="#dcc4ff" stroke-width="4"/><circle cx="160" cy="88" r="17" fill="#dcc4ff"/></g><path d="M84 128h152v14H84z" fill="#6a22d6"/><path d="M84 146h152v14H84z" fill="#4a2090"/></svg><h3>Pay the crew</h3><p>The listing opens on Eldorado. Check out there.</p></li>
 <li><svg viewBox="0 0 320 190" aria-hidden="true"><rect width="320" height="190" rx="20" fill="#0f061e"/><path d="M0 142h320v28q0 20-20 20H20q-20 0-20-20z" fill="#1c0b38"/><path class="road" d="M-40 166H360" stroke="#dcc4ff" stroke-width="5" stroke-dasharray="26 22"/><g class="car"><path d="M236 116l84-26v44z" fill="#dcc4ff" opacity=".35"/><path d="M66 130v-22q0-8 10-10l26-4 24-26q5-5 13-5h42q8 0 14 6l24 25 20 5q9 2 9 11v20z" fill="#8a3dff"/><path d="M116 93l18-19h20v19zM162 93V74h18q5 0 8 4l14 15z" fill="#0f061e"/><circle cx="104" cy="132" r="19" fill="#07040c" stroke="#dcc4ff" stroke-width="6"/><circle cx="206" cy="132" r="19" fill="#07040c" stroke="#dcc4ff" stroke-width="6"/></g></svg><h3>Make the getaway</h3><p>Order lands, you ride off into the night.</p></li>
 </ol></div></section>
-<section class="band end"><h2>Sirens in two minutes. One more?</h2><a class="btn mag" href="#listings">Back to the loot</a></section>
+<section class="band end"><h2>Sirens in two minutes. One more?</h2><a class="btn mag" href="#listings">Back to the loot</a> <a class="btn mag alt" href="https://discord.gg/VNbJtqvkvx" target="_blank" rel="noopener">Join the Discord</a></section>
 <footer><span>k3rmitx store</span><span>Independent seller. Not affiliated with Eldorado or any game.</span></footer>
 
 <script>
@@ -120,7 +122,7 @@ const STORE = 'k3rmitx';
 const DISCONNECT_ART = 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs><radialGradient id="b" cx=".46" cy=".45" r=".75"><stop stop-color="#8a3dff"/><stop offset="1" stop-color="#1c0b38"/></radialGradient></defs><rect width="400" height="400" fill="url(#b)"/><path d="M0 120h132v132H0z" fill="#0f061e"/><path d="M84 152h48v68H84z" fill="#000"/><path d="M84 162h26v7H84zM84 178h26v7H84zM84 194h26v7H84z" fill="#dcc4ff"/><path d="M148 142l20-30 6 22 22-34M150 186h34M148 230l20 30 6-22 22 34" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M330 186c40 0 30 60 90 54" fill="none" stroke="#4a2090" stroke-width="40"/><path d="M296 150h40q12 0 12 12v48q0 12-12 12h-40z" fill="#a668ff"/><path d="M206 138h96v96h-96z" fill="#f6f0ff"/><path d="M206 214h96v20h-96z" fill="#b98aff"/><path d="M206 152h44v7h-44zM206 168h44v7h-44zM206 184h44v7h-44z" fill="#6a22d6"/><path d="M0 300h400v100H0z" fill="#0f061e"/><text x="200" y="363" text-anchor="middle" textLength="340" lengthAdjust="spacingAndGlyphs" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="44" fill="#f6f0ff">DISCONNECT</text></svg>`);
 const RIFLE_ART = 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs><radialGradient id="b" cx=".5" cy=".42" r=".75"><stop stop-color="#8a3dff"/><stop offset="1" stop-color="#1c0b38"/></radialGradient></defs><rect width="400" height="400" fill="url(#b)"/><g fill="none" stroke="#dcc4ff" stroke-opacity=".3" stroke-width="3"><circle cx="200" cy="155" r="80"/><circle cx="200" cy="155" r="125"/></g><g transform="rotate(-12 200 160)"><path d="M28 142l70-8v34l-22 6-42 26H28z" fill="#0f061e"/><path d="M96 128h136v44H96z" fill="#0f061e"/><path d="M96 128h136v10H96z" fill="#dcc4ff"/><path d="M232 134h76v32h-76z" fill="#4a2090"/><path d="M246 142h10v16h-10zM266 142h10v16h-10zM286 142h10v16h-10z" fill="#0f061e"/><path d="M308 144h54v10h-54zM358 139h20v20h-20z" fill="#0f061e"/><path d="M322 144v-18h8v18z" fill="#0f061e"/><path d="M182 172h36q4 36 28 58l-32 16q-30-32-32-74z" fill="#dcc4ff"/><path d="M118 172h30l-12 50h-30z" fill="#0f061e"/><path d="M150 174q2 24 28 22" fill="none" stroke="#0f061e" stroke-width="7"/><path d="M132 128v-10h64v10z" fill="#4a2090"/><path d="M124 96h80v24h-80z" fill="#f6f0ff"/><path d="M194 90h16v36h-16z" fill="#b98aff"/></g><path d="M0 300h400v100H0z" fill="#0f061e"/><text x="200" y="363" text-anchor="middle" textLength="320" lengthAdjust="spacingAndGlyphs" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="44" fill="#f6f0ff">KL-545 Mk3</text></svg>`);
 const LISTINGS = [
-  {name:'Disconnect', price:'$30', img:DISCONNECT_ART, href:'https://www.eldorado.gg/rob-run-items/oi/9556fc4e-4349-497b-87cf-08df66864a0c', note:'Megabonk cheat. Single-player only, leaderboards off.'},
+  {name:'Disconnect', price:'$30', img:DISCONNECT_ART, href:'#', note:'Megabonk cheat. Single-player only, leaderboards off.'},
   {name:'KL-545 Mk3', price:'$0.45 each', img:RIFLE_ART, href:'https://www.eldorado.gg/rob-run-items/oi/f0e42b9b-834d-444c-856b-08df66866728', note:'ROB RUN item. Works on any server.'},
   {name:'Listing 3', price:'', img:'', href:'#'},
   {name:'Listing 4', price:'', img:'', href:'#'},
